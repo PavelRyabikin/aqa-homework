@@ -1,8 +1,8 @@
 package ru.netology.service;
 
-import org.testng.annotations.Test;
+import org.junit.Test;
 
-import static org.testng.Assert.*;
+import static org.junit.Assert.assertEquals;
 
 public class CashbackHackServiceTest {
 
@@ -12,7 +12,7 @@ public class CashbackHackServiceTest {
         int amount = 1;
 
         int actual = service.remain(amount);
-        assertEquals(actual, 999);
+        assertEquals(999, actual);
     }
 
     @Test
@@ -21,7 +21,7 @@ public class CashbackHackServiceTest {
         int amount = 900;
 
         int actual = service.remain(amount);
-        assertEquals(actual, 100);
+        assertEquals(100, actual);
     }
 
     @Test
@@ -30,7 +30,7 @@ public class CashbackHackServiceTest {
         int amount = 1100;
 
         int actual = service.remain(amount);
-        assertEquals(actual, 900);
+        assertEquals(900, actual);
     }
 
     @Test
@@ -39,6 +39,6 @@ public class CashbackHackServiceTest {
         int amount = 1000;
 
         int actual = service.remain(amount);
-        assertEquals(actual, 0);
+        assertEquals(0, actual);
     }
 }
